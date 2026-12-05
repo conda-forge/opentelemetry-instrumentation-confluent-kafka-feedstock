@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.66b3"
+  version: "0.67b1"
 
 package:
   name: opentelemetry-instrumentation-confluent-kafka
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-confluent-kafka/opentelemetry_instrumentation_confluent_kafka-${{ version }}.tar.gz
-  sha256: 892dc5545e3a5f3f19a1f7300e5246d9e21433d2bee0d617a9f205f1b872cc3d
+  sha256: 051f47f9c2889ecb65ac9e057625d3047999794361cb27cec3f3d529fec97020
 
 build:
   number: 0
